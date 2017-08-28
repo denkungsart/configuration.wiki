@@ -19,7 +19,6 @@ For example:
 * Please read [How to Write a Git Commit Message](http://chris.beams.io/posts/git-commit/) and adapt the guidelines outlined there
 * Make sure your commit message includes `fixes #issue-number` if a related issue exists.
 * when multiple commits go inside a PR to resolve an issue, the PR title should be "..., resolves #1691". The individual commits should have "..., ref #1691" (as each commit for itself does not resolve the issue)
-* only when one commit really solves an issue it should have "..., resolves #" (or "..., fixes # ")
 * Avoid including files in source control that are specific to your development machine or process. Use global .gitignore for those.
 
 ## Pull requests
