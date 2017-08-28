@@ -7,7 +7,6 @@ For example:
 
 ```
 1691-blank-jazz-landingpage
-1682-kinderchoere
 1664-dropdown-filter-regression
 1435-heading-line-height-regression
 1787-staging-basic-auth
