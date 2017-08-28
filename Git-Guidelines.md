@@ -1,5 +1,7 @@
 ## Git branches
 
+When naming git branches: 
+
 * Put the related issue number at the beginning, but please leave out the hash
 * Add a brief description after the issue number, separate issue number and individual words w/ dashes
 
