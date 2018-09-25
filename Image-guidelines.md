@@ -4,7 +4,7 @@ Prior to committing images please read this guide:
 
 * Only use JPEGs for photographs, do not use JPEGs for icons and logos
 * Crop images so that any unnecessary content is removed
-* Use [ImageMagick](https://www.imagemagick.org/script/binary-releases.php) with the following commands for all JPEG images prior to committing them to the repository:
+* Use [ImageMagick](https://www.imagemagick.org/script/download.php) with the following commands for all JPEG images prior to committing them to the repository:
 
 ```
 convert -strip -sampling-factor 4:2:0 -interlace line -quality 70 input.jpg output.jpg
