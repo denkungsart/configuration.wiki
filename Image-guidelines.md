@@ -39,4 +39,12 @@ done < <(find . -type f -name "*.png")
 ```
 
 
-https://github.com/svg/svgo
+## SVG
+
+Use https://github.com/svg/svgo to optimize svg's w/ multipass option, e.g.:
+
+```
+svgo --multipass app/assets/images/logo.svg
+```
+
+Note: In case dimensions or width/height parameters are required the optimization might remove them, so be sure to add them back if relevant.
