@@ -37,3 +37,6 @@ while IFS= read -r file; do
   pngcrush -rem gAMA -rem cHRM -rem iCCP -rem sRGB -rem alla -rem text -reduce $file ./output/$file
 done < <(find . -type f -name "*.png")
 ```
+
+
+https://github.com/svg/svgo
